@@ -1,5 +1,9 @@
 # Endringslogg for Amalie
 
+## 1.2.0 – 2026-12-02
+
+Samler rettelsene fra 2. desember: bestemt form i ingressen (G5), KA5 appetitt og mellomtitler som spørsmål, svar eller verdi. Detaljene står under.
+
 ## 1.1.0 – 2026-11-27: kommersiell avsender
 
 - **Nytt oppslag `kommersiell.md` (KA1–KA4).** Amalie bruker det når avsenderen selger et produkt eller en tjeneste, og leseren er kunde. Sannheten og tallene står som før. Oppslaget endrer hvordan sannheten blir sagt. Grunnen: Chris ville at tekster for kommersielle kunder skal være ærlige og samtidig få fram det positive. Grunnlaget er rettelser Chris har gjort i tekster for én matvarekunde, gjort generelle.
@@ -10,6 +14,18 @@
 - **Tre regler for alle avsendere:** G6 sier hva en egenskap gjør og hva leseren merker. G2 sier at siste avsnitt sier hva leseren får eller kan gjøre. Ny B18 i feilkatalogen: forsvar og innrømmelser. Eksempelet «Her er tallene, så kan du vurdere selv» er tatt ut av B6, fordi B18 stryker frasen.
 - **Gjennomgang:** Et faktum som mangler eller er svakere enn i kilden hos en kommersiell avsender, er et funn med høy alvorlighet (KA1).
 - **Tester som var grunnlaget:** Tre blindtester 27.11 i `docs/blindtest-2026-11-27*/`. Runde 1 viste at justeringen skjøv ulempen nedover, og KA2 ble rettet. Runde 2 viste at kontrollsteget slapp gjennom en sammenligning uten «omtrent», og KA1 ble strammet inn. Runde 3, med vanskelige saker, viste at justeringen ga tryggere tekster, og at offentlige råd om produkttypen bør stå (KA3).
+
+## Rettelse 2026-12-02: bestemt form i ingressen
+
+- **G5 har fått et punkt om bestemt form.** Bestemt form («prisene», «hvert svar») viser til noe leseren skal kjenne fra før. Første gang noe nevnes, sier Amalie hva det er. En ingress som beskriver siden, beskriver det leseren kommer til å se. Selvgjennomgangen steg 2 sjekker ingressen for dette. Grunnen: en ingress til en side med spørsmål og svar for en matvarekunde sa «Tallene står på pakken, og hvert svar lenker til en side med hele forklaringen». Leseren visste ikke hvilke tall, hvilken pakke eller hvilke svar. Eksempelet i reglene er hentet fra et annet område. Testene i `tests/` er ikke kjørt etter endringen.
+
+## Tillegg 2026-12-02: KA5 appetitt
+
+- **Ny KA5 i `kommersiell.md`: mat og drikke, ordene skal smake.** Amalie leser hvert ord ved siden av maten og spør hvilket bilde leseren ser for seg. Ord som vekker søl, teknikk eller rester byttes ut. Eksempel fra Chris: «Klem en klatt på knekkebrødet» gir ikke matlyst, «Smør et lag på knekkebrødet» gjør. Gjelder alle matprodusenter. Appetitt går aldri foran fakta (KA1). Testene i `tests/` er ikke kjørt etter endringen.
+
+## Rettelse 2026-12-02
+
+- **Mellomtitler kan være spørsmål, svar eller verdi.** «Mengden innhold» i grunnreglene sa «Bruk spørsmålene som mellomtitler» for alle tekster av middels lengde. Nå sier mellomtittelen det viktigste i avsnittet under: spørsmålet, svaret eller verdien leseren får. Testen er om leseren ville stilt spørsmålet med de samme ordene, for eksempel i et søk. T3 (markedsføring) har fått en linje og et eksempel om mellomtitler som sier verdien. Grunnen: Chris syntes spørsmålene i en inspirasjonssak for en matvarekunde var påtvunget. Saken løfter fram en verdi, og verdien kan stå allerede i mellomtittelen. Testene i `tests/` er ikke kjørt etter endringen.
 
 ## Rettelse 2026-11-27
 

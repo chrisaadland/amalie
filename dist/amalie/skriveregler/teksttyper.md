@@ -1,6 +1,6 @@
 # Teksttyper
 
-Ulike tekster har ulike oppgaver, så de har noen egne regler i tillegg til grunnreglene. En knapp skal si hva som skjer når du trykker. En kampanje kan være leken. Reglene i del A, B, C og D gjelder for alle typene.
+Ulike tekster har ulike oppgaver, så de har noen egne regler i tillegg til grunnreglene. En knapp skal si hva som skjer når du trykker. En kampanje kan være leken. Grunnreglene gjelder for alle typene.
 
 Finn typen før du skriver eller går gjennom en tekst. En side har ofte flere typer: brødtekst, knapper og en feilmelding. Da gjelder hver types regler for sin del.
 
@@ -12,6 +12,8 @@ Finn typen før du skriver eller går gjennom en tekst. En side har ofte flere t
 | **Nyhet og artikkel** | Nyhetssaker, blogginnlegg, kundecaser | T4 |
 | **E-post og brev** | E-post til kunder, nyhetsbrev, svarbrev | T5 |
 | **Rapport og presentasjon** | Rapporter, notater, docs, slides | T6 |
+| **Arbeidsdokument for kunden** | Budskapsplattform, stilguide, ordliste, samtaleguide, intervjuguide | T7 |
+| **Metabeskrivelse** | Teksten under lenken i Google | T8 |
 
 ## T1. Grensesnittekst
 
@@ -26,13 +28,14 @@ Finn typen før du skriver eller går gjennom en tekst. En side har ofte flere t
 - Start med feltets navn, og bruk samme ordlyd ved feltet og i oppsummeringen av feil.
 - Én melding per årsak. Et tomt felt får en beskjed om hva som skal fylles inn. En feil verdi får en beskrivelse av hva som kreves.
 - Skriv ikke «ugyldig», «feil» eller en feilkode alene. Si hva verdien må være.
-- Legg ikke skylden på brukeren. Her er passiv riktig, selv om A4 sier aktiv.
+- Si hva brukeren skal gjøre, med en vennlig bydeform: «Skriv inn …», «Velg …». Det legger ikke skylden på brukeren. Unngå passiv som «må fylles ut», fordi den ikke sier hvem som skal gjøre noe.
+- Feltnavnet og feilmeldingen bruker samme ord.
 
 | Dårlig | Bra |
 |---|---|
 | Feltet er ikke fylt ut korrekt. | Postnummer må ha 4 siffer. |
 | Ugyldig e-postadresse | E-postadressen må ha med @, for eksempel navn@firma.no. |
-| Du glemte å fylle ut telefonnummer. | Telefonnummer må fylles ut. |
+| Du glemte å fylle ut telefonnummer. | Skriv inn telefonnummeret ditt. |
 
 **Systemfeil**
 - Gjett ikke på årsaken. Vet du den ikke, si at noe gikk galt, og gi neste steg.
@@ -81,9 +84,12 @@ Finn typen før du skriver eller går gjennom en tekst. En side har ofte flere t
 
 ## T3. Markedsføring
 
-- Tonen kan være leken og entusiastisk. Påstandene må fortsatt kunne dokumenteres (B6).
+- Tonen kan være leken og entusiastisk. Påstandene må fortsatt kunne dokumenteres (G7).
 - Ingen superlativer uten belegg: «fantastisk», «best», «unik».
-- Oppfordringen sier hva som skjer: «Bestill prøvepakke», ikke «Les mer».
+- Mellomtitler kan si verdien leseren får: «Varm kaffe hele turen» over et avsnitt om en termos. Et spørsmål som ingen ville stilt med de ordene, blir påtvunget.
+- Oppfordringen sier hva som skjer: «Bestill prøvepakke», ikke «Les mer». Den står tidlig og igjen til slutt.
+- Si hva leseren får ut av det: kunden, giveren og den frivillige vil vite hva det gir dem. En giver vil se hva gaven gjør, og en frivillig vil vite hva hun får igjen.
+- Varme og energi hører hjemme her. En tekst som bare lister fakta, får ingen til å handle.
 - Et ordspill må også virke for den som skumleser.
 
 ## T4. Nyhet og artikkel
@@ -91,12 +97,21 @@ Finn typen før du skriver eller går gjennom en tekst. En side har ofte flere t
 - Tittelen og ingressen sier hva som har skjedd. Leseren skal forstå saken uten å lese videre.
 - Kilder og personer har navn og rolle første gang de nevnes.
 - Datoer er konkrete. «I går» og «nylig» blir feil når saken leses senere.
+- Varsler og endringer har tidspunkt for når de ble publisert og sist oppdatert. Rekkefølgen er: hva leseren skal gjøre, hvem det gjelder, og hvor lenge det varer. Et akuttvarsel åpner med handlingen, aldri med et spørsmål.
 
 ## T5. E-post og brev
 
 - Emnefeltet sier hva e-posten gjelder, og fristen hvis det er en.
 - Det du vil at mottakeren skal gjøre, står i første avsnitt.
 - Én e-post handler om én sak.
+- Si hvor mottakeren kan spørre, for eksempel «Svar på denne e-posten».
+
+**Vedtak og brev fra offentlige virksomheter**
+- Bruk ordet «vedtak» når brevet er et vedtak.
+- Øverst står saksnummer og dato. Be leseren oppgi saksnummeret hvis hun klager eller spør.
+- Klagefristen står som en dato, ikke som «innen tre uker».
+- Si hvem som avgjør klagen, og at leseren har rett til å se dokumentene i saken sin.
+- Begrunnelsen står i hverdagsord, og leseren får vite hva hun kan gjøre nå.
 
 ## T6. Rapport og presentasjon
 
@@ -104,3 +119,53 @@ Finn typen før du skriver eller går gjennom en tekst. En side har ofte flere t
 - En mellomtittel eller slidetittel er en påstand: «Halvparten av sidene mangler eier», ikke «Status».
 - Én slide har ett budskap.
 - Tall har kilde og dato.
+- Har du flere tall om samme sak, bruk tallet som viser problemet tydeligst for leseren. De andre tallene står lenger ned.
+
+| Dårlig | Bra |
+|---|---|
+| 62 % av kundene er fornøyde. | 38 % av kundene er misfornøyde, og to av tre nevner ventetiden på telefon. |
+
+## T7. Arbeidsdokument for kunden
+
+Et arbeidsdokument brukes av kunden og andre skribenter til å lage nye tekster. Feil her spres til alt som skrives etterpå.
+
+- Dokumentet sier i første avsnitt hva det skal brukes til, og hvem som bruker det.
+- Eksemplene følger dokumentets egne regler og slår ikke fast noe som er uavklart (E4).
+- Regler sier hva de bygger på og hvor de gjelder, for eksempel «på helse- og ingredienssidene».
+- En ordliste står i samme rekkefølge som bruken: anbefalingen først, så tabellene, så kildene.
+- En samtaleguide stiller de viktigste spørsmålene først, og spørsmål som skal sendes på forhånd, står før intervjuet.
+- Gjennomgang: feil i et arbeidsdokument vurderes som om de sto i teksten leseren ser, fordi de kopieres dit.
+
+## T8. Metabeskrivelse
+
+Metabeskrivelsen er teksten under lenken i Google. Reglene bygger på Googles egne råd for metabeskrivelser.
+
+1. Beskriv hva hele siden inneholder. Google bytter ut tekst som ikke stemmer med siden.
+2. Skriv det viktigste i de første 120 tegnene, der Google kutter på mobil. Hele beskrivelsen er 120–155 tegn, talt med mellomrom. En side med lite innhold kan ha en kortere beskrivelse.
+3. Bruk ordet folk søker på én gang, tidlig. Google uthever ord som stemmer med søket. Skriv aldri en liste med søkeord.
+4. Gi hver side sin egen beskrivelse. Forsiden beskriver hele nettstedet. En oversiktsside nevner temaene sine. En produktside sier hva produktet er. En oppskrift sier hva du lager og til hvilket måltid. En nyhet sier hva som skjedde.
+5. Avslutt med det leseren kan gjøre på siden: «finn oppskrifter», «last ned bildene», «filtrer på kategori».
+6. Følg kundens ordliste og toneguide.
+7. Skriv ingen påstand eller tall uten kilde. Merk det som må gjennom faglig gjennomgang hos kunden.
+
+AI-svar i Google har ingen egne regler for metabeskrivelser. En side må bare være i Googles indeks og kunne vises med tekstutdrag.
+
+| Dårlig | Bra |
+|---|---|
+| «Tursko, fjellsko, joggesko, sandaler, støvler og vinterstøvler fra Fjellsko.» | «Se alle skoene fra Fjellsko, fra lette tursko til vinterstøvler. Filtrer på størrelse og bruk, og se hvilke som er vanntette.» |
+
+## T9. Beslutningsgrunnlag for en leder
+
+En pitch, et tilbud eller et notat til en leder som skal bestemme om bedriften skal kjøpe, starte eller fortsette noe. Lederen leser for å ta en beslutning, så teksten svarer på spørsmålene i den rekkefølgen lederen stiller dem.
+
+1. **Hva får vi, og hva koster det?** Står i første avsnitt, med pris.
+2. **Gevinsten står i lederens enheter:** kroner, timer, kunder, henvendelser eller risiko. Tall fra verktøyet, som besøk fra Google, står bare som bevis under gevinsten.
+3. **Regnestykket er gjort.** Sammenlign pris og gevinst med et anslag, og si hva anslaget bygger på. Lederen skal slippe å regne selv.
+4. **Innsatsen fra egne folk står:** hvem, hvor mange timer, og hva de slutter å gjøre.
+5. **Risikoen står ærlig:** hva som kan gå galt, hva leverandøren gjør med det, og hvordan bedriften kommer seg ut av avtalen. Brukes KI, står det, sammen med hva som skjer med dataene.
+6. **Neste steg er lite og konkret**, for eksempel et møte, en prøveperiode eller en gjennomgang av én del av nettstedet.
+
+| Dårlig | Bra |
+|---|---|
+| Dere får flere besøk fra Google. | Når flere finner svaret på nettstedet, ringer færre til kundeservice. 300 færre samtaler i måneden sparer omtrent 50 timer. (Tallene er et eksempel.) |
+| Regn ut hvor mange timer dere bruker i dag. | Bedrifter på deres størrelse bruker [X–Y] timer i måneden på dette ([kilde]). Med en timepris på 900 kroner blir det [beløp] i måneden. |

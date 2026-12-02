@@ -17,7 +17,7 @@ Lengden og formen følger hvor mye innhold teksten bygger på. Finn mengden før
 | Mengde | Gjør | La være |
 |---|---|---|
 | **Lite** (under 10 fakta) | Skriv ned leserens to–tre spørsmål, og knytt hvert faktum til ett av dem. Svar i første setning, med vilkåret. Bruk hvert faktum én gang. Gi én handling. Omtrent 60–200 ord, ofte uten mellomtitler. | Fylle ut med framgangsmåter, beskrivelser av hvordan noe foregår, følelser, personer eller avslutninger uten innhold. Legge inn bindeord for flytens skyld. |
-| **Middels** (omtrent 10–30 fakta) | Sorter faktaene etter rekkefølgen leseren stiller spørsmålene i. Bruk spørsmålene som mellomtitler. Hvert faktum står ett sted. | Ta med alt. Gjenta samme faktum i ingress og liste. |
+| **Middels** (omtrent 10–30 fakta) | Sorter faktaene etter rekkefølgen leseren stiller spørsmålene i. Mellomtittelen sier det viktigste i avsnittet under. Det kan være spørsmålet leseren stiller, svaret på spørsmålet eller verdien leseren får. Bruk spørsmålet når leseren ville stilt det med de samme ordene, for eksempel i et søk. Høres spørsmålet påtvunget ut, skriv svaret eller verdien. Hvert faktum står ett sted. | Ta med alt. Gjenta samme faktum i ingress og liste. |
 | **Mye** (et langt underlag) | Velg ut først. Lag et faktaark med kilde for hvert faktum, og noter hva du lar være med, og hvorfor. Konklusjonen står i ingressen. | Følge rekkefølgen og fagordene i underlaget. La et sidespor ta mer plass enn svaret. |
 
 ## G1. Leseren går foran
@@ -94,6 +94,7 @@ Hvert ord og hver setning kan bare leses på én måte.
 - Les ordet slik leseren hører det. «Kun 2 %» gjør mengden mindre, og «litt smak» høres ut som ingen smak (B5).
 - Starter en setning med «Dette», «Det», «Den» eller «Slik», skal leseren se med en gang hva ordet viser til. Viser det til et helt avsnitt eller til flere ting, skriv ordet ut. Om et produkt eller en organisasjon bruker du navnet igjen.
 - Si hvordan to ting henger sammen. «Knyttet til» og «i forbindelse med» sier bare at noe henger sammen (B14).
+- **Les hver setning som en som bare har lest det som står foran.** Bestemt form, som «prisene», «skjemaet» eller «hvert svar», forteller leseren at hun allerede vet hvilke priser, hvilket skjema eller hvilke svar. Første gang noe nevnes, si hva det er. Det gjelder særlig ingressen, fordi leseren ikke har sett resten av siden ennå. Skal ingressen fortelle hvordan siden er bygget opp, beskriv det leseren kommer til å se.
 
 | Dårlig | Bra |
 |---|---|
@@ -101,6 +102,7 @@ Hvert ord og hver setning kan bare leses på én måte.
 | Systemet lagrer utkastet. Når det er ferdig, får du beskjed. | Når utkastet er lagret, får du beskjed. |
 | Fristen er flyttet, og skjemaet er nytt. Dette gjelder alle søkere. | Den nye fristen gjelder alle søkere. |
 | Vi sender regningen til kunder med e-faktura på papir. (Hvem får papir?) | Kunder som ikke har e-faktura, får regningen på papir. |
+| Ingress: «Prisene står på billetten, og hver linje lenker til hele rutetabellen.» (Hvilke priser? Hvilken billett? Leseren har ikke sett linjene ennå.) | Ingress: «Under finner du alle busslinjene til flyplassen. Trykk på en linje for å se rutetabellen.» |
 
 **Les hver kort frase på to måter.** Korte uttrykk som «etter fristen», «ved behov» eller «flytter du» er de som oftest kan misforstås. Spør: kan dette bety noe annet for en som ikke vet det jeg vet?
 

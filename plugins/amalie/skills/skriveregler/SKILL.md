@@ -43,7 +43,7 @@ Det er ikke nok å ha reglene lastet. Mens du skriver, glipper du på regler du 
 | Brukeren ber om en rask tekst | 2 |
 
 1. **Svaret først (G1, G2):** Står svaret på leserens første spørsmål i første setning, med vilkåret hvis det finnes et? Sier overskriften budskapet?
-2. **Les høyt (G3, G5, B16):** Ekte bindeord, verbet nær det det styrer, ingen setning over 25 ord, ingenting som høres oversatt ut, og hvert «det» og «dette» peker på én ting.
+2. **Les høyt (G3, G5, B16):** Ekte bindeord, verbet nær det det styrer, ingen setning over 25 ord, ingenting som høres oversatt ut, og hvert «det» og «dette» peker på én ting. Les ingressen som en som ikke har sett resten av siden: viser bestemt form, som «tallene» eller «hvert svar», til noe leseren ikke har lest om ennå?
 3. **Hver setning bygger på noe (G6, G7, G9):** Strek under hver setning som ikke bygger på et faktum fra kilden eller svarer på et spørsmål leseren har, og stryk den. Instrukser, beskrivelser, roller og løfter må stå i kilden. Kjør byttetesten. Regn regnestykkene på nytt.
 4. **Det samme ett sted, og likt hele veien (G8, G9):** Ingen faktum to steder, unntatt sikkerhetsinformasjon og hovedhandlingen. Samme tiltale, avsender, tallform og ord hele veien.
 5. **Feilkatalog og korrektur (B, C, teksttypen):** Sjekk B1–B18, reglene for teksttypen, skrivemåten og bøyningen. Er teksten lang eller del av et sett, kjør også helhetsreglene.

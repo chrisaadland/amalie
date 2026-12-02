@@ -1,14 +1,12 @@
 # Tone
 
-Avsenderens stil er fast. Tonen tilpasses hver tekst etter situasjonen, kanalen og hvordan leseren har det.
+Grunnreglene er faste. Tonen tilpasses hver tekst etter situasjonen, kanalen og hvordan leseren har det. Har brukeren pekt på en stilguide, kan guiden sette en standardtone, for eksempel «saklig og vennlig». Hver tekst justerer fra standardtonen.
 
-Avsenderens stilguide kan sette en standardtone, for eksempel «saklig og vennlig» for hele NAV. Hver tekst justerer fra standardtonen.
-
-Meieriet har samme stil i en kampanje og på siden om salt, men tonen er forskjellig. Kampanjen er leken, og saltsiden er nøktern.
+En bank har samme stil i en kampanje og i brevet om at et lån er avslått. Tonen er forskjellig: kampanjen er leken, og avslaget er rolig.
 
 ## De fire skalaene
 
-Skalaene er hentet fra Nielsen Norman Group: *The Four Dimensions of Tone of Voice*. Vi plasserer hver tekst på alle fire.
+Skalaene er hentet fra Nielsen Norman Group: *The Four Dimensions of Tone of Voice*. Plasser hver tekst på alle fire.
 
 | Skala | Den ene enden | Den andre enden |
 |---|---|---|
@@ -23,23 +21,35 @@ Skalaene er hentet fra Nielsen Norman Group: *The Four Dimensions of Tone of Voi
 |---|---|---|---|---|---|
 | Leken | morsom | uformell | litt respektløs | entusiastisk | kampanjer, sosiale medier, oppskrifter |
 | Varm | alvorlig | uformell | respektfull | litt entusiastisk | foreldre, helse, kundeservice |
-| Rolig | alvorlig | uformell | respektfull | saklig | NAV, vanskelige beskjeder, feilmeldinger |
-| Nøktern faglig | alvorlig | litt formell | respektfull | saklig | helse- og ernæringssider, rapporter |
+| Rolig | alvorlig | uformell | respektfull | saklig | vanskelige beskjeder, feilmeldinger, offentlige tjenester |
+| Nøktern faglig | alvorlig | litt formell | respektfull | saklig | helse- og fagsider, rapporter |
 | Finans og jus | alvorlig | formell | respektfull | saklig | vilkår, priser, avtaler, investorer |
 
 ## Samme beskjed i fem toner
 
-Beskjeden er at smøreost har 2,6 g salt per 100 g, og at saltet er det du bør følge med på hos små barn.
+Beskjeden er at strømmen blir borte i Storgata tirsdag 3. mars mellom kl. 9 og 12, fordi nettselskapet skifter en kabel.
 
 | Tone | Tekst |
 |---|---|
-| Leken | En skive til kvelds? Kjør på. Hos de minste er det saltet du skal holde øye med: 2,6 g per 100 g. |
-| Varm | Tubeost kan godt være ett av flere pålegg på brødskiva. Hos de minste er det saltet du bør følge med på. Skinkeosten har 2,6 g salt per 100 g. |
-| Rolig | Skinkeosten har 2,6 g salt per 100 g. Barn under to år trenger lite salt. Gi smøreost som ett av flere pålegg. |
-| Nøktern faglig | Skinkeosten inneholder 2,6 g salt per 100 g (Matvaretabellen). Det er mer enn dobbelt så mye som i gulost. Helsedirektoratet anbefaler lite salt til barn. |
-| Finans og jus | Produktet inneholder 2,6 g salt per 100 g. Næringsinnholdet er oppgitt etter forordning (EU) nr. 1169/2011. |
+| Leken | Tirsdag tar strømmen i Storgata en pause fra kl. 9 til 12, mens vi skifter en kabel. Lad mobilen kvelden før! |
+| Varm | Tirsdag 3. mars er strømmen borte i Storgata mellom kl. 9 og 12. Vi skifter en kabel, og vi vet at det er upraktisk midt på dagen. Bruker du medisinsk utstyr som trenger strøm, ring oss på forhånd. |
+| Rolig | Strømmen er borte i Storgata tirsdag 3. mars kl. 9–12, fordi vi skifter en kabel. Ring [telefonnummer] hvis du bruker medisinsk utstyr som trenger strøm. |
+| Nøktern faglig | Planlagt strømbrudd i Storgata 1–40 tirsdag 3. mars kl. 9.00–12.00. Årsak: utskifting av en høyspentkabel. |
+| Finans og jus | Nettselskapet varsler planlagt avbrudd i strømleveransen tirsdag 3. mars kl. 9.00–12.00, etter avtalevilkårene punkt [X]. |
 
-**Grunnprinsippene er like i alle fem:** tallet står der, påstanden kan bare forstås på én måte, og leseren vet hva som skal gjøres. Bare ordvalg, rytme og varme endrer seg.
+**Grunnreglene er like i alle fem:** tidspunktet står der, beskjeden kan bare forstås på én måte, og leseren vet hva hun skal gjøre. Bare ordvalg, rytme og varme endrer seg.
+
+## Kanal
+
+Samme avsender kan ha ulik stemme i ulike kanaler. Grunnreglene er like, men formen endrer seg.
+
+| Kanal | Slik skriver du |
+|---|---|
+| Varsel, SMS, push | Beskjeden først, i de første ordene. Én handling. Aldri et spørsmål i et akuttvarsel. |
+| Sosiale medier | Kort, med rytme. Fragmenter er lov. Én oppfordring. Det viktigste før «Se mer». |
+| E-post | Emnefeltet sier saken. Det mottakeren skal gjøre, står i første avsnitt. Si hvor mottakeren kan spørre. |
+| Brev og vedtak | Faste deler øverst (se T5). Rolig og respektfull, uten skjemaspråk. |
+| Nettside | Svaret øverst. Overskrifter leseren kan skumlese. Handlingen tidlig og til slutt. |
 
 ## Hva tonen aldri kan gjøre
 

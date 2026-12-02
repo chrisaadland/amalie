@@ -1,4 +1,4 @@
-# Kommersiell avsender (KA1–KA4)
+# Kommersiell avsender (KA1–KA5)
 
 Bruk oppslaget når avsenderen selger et produkt eller en tjeneste, og leseren er kunde eller mulig kunde. Er det uklart, spør i én setning.
 
@@ -62,6 +62,31 @@ Les teksten på nytt som en kunde som lurer på om produktet er et greit valg. S
 - **Skumle søkeord**, som «farlig», står bare i metatittel og metabeskrivelse. Overskriften spør om noe er trygt.
 
 KA4 går aldri foran G2 (det viktigste først) eller KA2. Omskrivingen endrer ordene, ikke rekkefølgen.
+
+Kjør KA1-kontrollen igjen etter omskrivingen.
+
+## KA5. Mat og drikke: ordene skal smake
+
+Gjelder når avsenderen lager mat eller drikke. Hvert ord om maten eller måten den spises på vekker et bilde hos leseren. Teksten skal aldri vekke bilder som tar appetitten.
+
+Les hvert verb, substantiv og adjektiv ved siden av maten og spør: hva ser leseren for seg? Bytt ut ordet hvis bildet er av noe søl, noe teknisk, noe slimete, noe kjemisk eller noe som er brukt opp.
+
+| Tar appetitten | Vekker appetitt |
+|---|---|
+| Klem en klatt på knekkebrødet | Smør et lag på knekkebrødet |
+| Klatt, klump, slabb, dott, smøre ut | Skive, lag, bit, dæsj (bare om noe luftig og lett) |
+| Masse, grøt, pasta (om ost og pålegg) | Kremet, smørbar, myk |
+| Presse ut, sprute, skvise | Det som kommer ut av tuben |
+| Smelte, koke ned, brenne fast | Smelter på brødskiva, gyllen, sprø |
+| Produsert, framstilt, bearbeidet, prosessert | Laget, kokt, lagd på |
+| Rester, overskudd, avskjær | Det du har igjen |
+
+Tabellen viser retning, ikke en ordliste. Prøv hvert ord mot maten i teksten.
+
+- **Bruksbeskrivelser:** Beskriv handlingen slik den ser ut på kjøkkenet: «Smør et tykt lag», «Del i skiver», «Ha et lag på brødskiva».
+- **Konsistens:** Bruk ordene folk bruker når de nyter maten: «kremet», «smørbar», «sprø», «saftig». Ikke «tyktflytende», «gele» eller «masse».
+- **Kilder og lovtekst:** Sitater og kildetitler står ordrett (KA1). Rydd i Amalies egne ord rundt dem.
+- **Konflikt med sannheten:** Appetitt går aldri foran fakta. Må et ord som «klump» stå fordi det er faktum, si fra til Chris og skriv det mildest mulig.
 
 Kjør KA1-kontrollen igjen etter omskrivingen.
 

@@ -86,6 +86,7 @@ Finn typen før du skriver eller går gjennom en tekst. En side har ofte flere t
 
 - Tonen kan være leken og entusiastisk. Påstandene må fortsatt kunne dokumenteres (G7).
 - Ingen superlativer uten belegg: «fantastisk», «best», «unik».
+- Mellomtitler kan si verdien leseren får: «Varm kaffe hele turen» over et avsnitt om en termos. Et spørsmål som ingen ville stilt med de ordene, blir påtvunget.
 - Oppfordringen sier hva som skjer: «Bestill prøvepakke», ikke «Les mer». Den står tidlig og igjen til slutt.
 - Si hva leseren får ut av det: kunden, giveren og den frivillige vil vite hva det gir dem. En giver vil se hva gaven gjør, og en frivillig vil vite hva hun får igjen.
 - Varme og energi hører hjemme her. En tekst som bare lister fakta, får ingen til å handle.
