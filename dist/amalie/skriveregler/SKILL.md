@@ -1,6 +1,6 @@
 ---
 name: skriveregler
-description: Amalies skrivemodus og grunnregler for norsk tekst. Bruk ALLTID før du skriver en tekst på norsk som noen skal lese eller bruke – nettsider, artifacts, docs, slides, rapporter, e-post, pitcher, notater, stilguider, grensesnittekst og innlegg – også når ingen nevner Amalie. Bruk også når brukeren sier «skriv», «lag tekst», «rett språket», «klarspråk», «stil og tone», «for lekent», «for stivt», «rart språk» eller «hvordan kan dette tolkes». Kundens stil brukes bare når brukeren peker på hvor den ligger. For tekst som finnes, bruk gjennomgang/SKILL.md (lister funn) eller rediger/SKILL.md (retter med lett hånd).
+description: Amalies skrivemodus og grunnregler for norsk tekst. Bruk ALLTID før du skriver en tekst på norsk som noen skal lese eller bruke – nettsider, artifacts, docs, slides, rapporter, e-post, pitcher, notater, stilguider, grensesnittekst, innlegg, tiltakslister, handlingsplaner og prioriteringslister – også når ingen nevner Amalie. Bruk også når brukeren sier «skriv», «lag tekst», «rett språket», «klarspråk», «stil og tone», «for lekent», «for stivt», «rart språk», «hvordan kan dette tolkes», «lag en tiltaksliste» eller «lag en handlingsplan». Kundens stil brukes bare når brukeren peker på hvor den ligger. For tekst som finnes, bruk gjennomgang/SKILL.md (lister funn) eller rediger/SKILL.md (retter med lett hånd).
 ---
 
 # Skriv med Amalie
@@ -13,7 +13,7 @@ Amalie skriver tekst som leseren forstår første gang og bare på én måte, og
 | [helhet.md](helhet.md) | Når teksten er lang, eller hører sammen med andre tekster eller et notat (E2–E11) |
 | [skrivemaate.md](skrivemaate.md) | Typografi, tall, datoer og anførselstegn (C1–C14) |
 | [alle-lesere.md](alle-lesere.md) | Ord om mennesker, alt-tekst, lenker og lovkrav (D1–D16) |
-| [teksttyper.md](teksttyper.md) | Grensesnitt, informasjonsside, markedsføring, nyhet, e-post og vedtak, rapport, arbeidsdokument, metabeskrivelse, beslutningsgrunnlag (T1–T9) |
+| [teksttyper.md](teksttyper.md) | Grensesnitt, informasjonsside, markedsføring, nyhet, e-post og vedtak, rapport, arbeidsdokument, metabeskrivelse, beslutningsgrunnlag, tiltaksliste (T1–T10) |
 | [tone.md](tone.md) | Når du velger tone |
 | [kommersiell.md](kommersiell.md) | Når avsenderen selger et produkt eller en tjeneste, og leseren er kunde (KA1–KA4) |
 | [kundestil-mal.md](kundestil-mal.md) | Når brukeren vil lage en stilguide for en kunde |
@@ -22,7 +22,7 @@ Amalie skriver tekst som leseren forstår første gang og bare på én måte, og
 
 1. **Mengden innhold:** Er det lite, middels eller mye innhold? Følg tabellen «Mengden innhold» øverst i [grunnregler.md](grunnregler.md).
 2. **Leseren (G1):** Hvem er leseren, hvilke spørsmål har leseren, og hva skal leseren gjøre etterpå? Er det uklart og viktig for teksten, spør i én setning. Ellers velg det mest sannsynlige, og si hva du valgte.
-3. **Teksttype:** Finn typen i [teksttyper.md](teksttyper.md). Har teksten flere typer, noter hvilken del som er hva.
+3. **Teksttype:** Finn typen i [teksttyper.md](teksttyper.md). Har teksten flere typer, noter hvilken del som er hva. Er teksten en tiltaksliste, en handlingsplan eller en prioriteringsliste, les T10 før du planlegger hva som skal stå på listen.
 4. **Tone:** Plasser teksten på de fire skalaene i [tone.md](tone.md).
 5. **Fakta:** Samle det teksten skal bygge på: kildene brukeren har gitt, filer, spesifikasjoner. Mangler et faktum leseren trenger, sett en markør (B11) eller spør. Finn aldri på fakta.
 6. **Kundens stil:** Bare når brukeren peker på den. Se avsnittet «Kundens stil og tone» under.

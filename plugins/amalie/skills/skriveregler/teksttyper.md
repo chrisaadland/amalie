@@ -14,6 +14,8 @@ Finn typen før du skriver eller går gjennom en tekst. En side har ofte flere t
 | **Rapport og presentasjon** | Rapporter, notater, docs, slides | T6 |
 | **Arbeidsdokument for kunden** | Budskapsplattform, stilguide, ordliste, samtaleguide, intervjuguide | T7 |
 | **Metabeskrivelse** | Teksten under lenken i Google | T8 |
+| **Beslutningsgrunnlag** | Pitch, tilbud, notat til en leder | T9 |
+| **Tiltaksliste** | Tiltaksliste, handlingsplan, prioriteringsliste, anbefalinger med mange tiltak | T10 |
 
 ## T1. Grensesnittekst
 
@@ -169,3 +171,33 @@ En pitch, et tilbud eller et notat til en leder som skal bestemme om bedriften s
 |---|---|
 | Dere får flere besøk fra Google. | Når flere finner svaret på nettstedet, ringer færre til kundeservice. 300 færre samtaler i måneden sparer omtrent 50 timer. (Tallene er et eksempel.) |
 | Regn ut hvor mange timer dere bruker i dag. | Bedrifter på deres størrelse bruker [X–Y] timer i måneden på dette ([kilde]). Med en timepris på 900 kroner blir det [beløp] i måneden. |
+
+## T10. Tiltaksliste
+
+En liste over det som skal gjøres: tiltaksliste, handlingsplan, prioriteringsliste eller anbefalinger med mange tiltak. Leseren bruker listen til å vite hva som skal gjøres nå, hva som skal gjøres etterpå, og hva som venter på noe. Listen er så konkret at hver oppgave bare kan forstås på én måte, og så kort som det går.
+
+Les T10 før listen planlegges, ikke bare når den skrives. Punkt 4–7 handler om hva som skal stå på listen.
+
+**Oppbygging**
+
+1. **Øverst står det vi sier til kunden.** Én setning sier målet. Under står delene av arbeidet, nummerert. Hver del er en hel setning som sier hva vi gjør, og hva kunden får av det: «Vi retter fakta som spriker mellom sidene, slik at alle sidene sier det samme.» En etikett som «Et felles grunnlag» eller «Tekniske tiltak» sier ikke hva vi gjør. Fagord byttes med ord kunden kjenner. Til slutt står det vi trenger fra kunden. Kunden får bare denne delen, uten oppgavelisten.
+2. **Under står den interne listen. Hvert mål er en overskrift med verb:** «Lag sider som svarer på det kundene spør om».
+3. **Oppgavene står under målet, nummerert, med verb først.** Hver oppgave er én handling som noen kan gjøre og krysse av. Den sier hva som leveres, hva det inneholder og hva det bygger på: «Lag en side om hvordan sykkelen blir montert. Bruk monteringsvideoen som grunnlag for teksten.» Er leveransen et dokument, sier oppgaven hva dokumentet inneholder. Et tema eller et ønske er ingen oppgave: «Returrett», «Bedre synlighet».
+
+**Hva som skal stå på listen**
+
+4. **Hent fakta fra kundens egne kilder først:** nettstedet, produktark, pakninger og rapporter. Samle dem med kilde, og marker det som spriker eller mangler. Kunden får bare spørsmål om det som spriker eller mangler, samlet i én henvendelse.
+5. **Arbeid som kan starte, venter ikke.** Tekster kan skrives før kunden har bekreftet fakta. Fakta som ikke er bekreftet, merkes i utkastet og rettes før publisering. «Venter på» står bare der oppgaven ikke kan gjøres uten svaret: «Venter på 1.3».
+6. **Én oppgave per leveranse.** Tre sider som følger samme mal, er tre oppgaver. To tiltak som er samme arbeid, slås sammen til én oppgave.
+7. **Vurder om tiltaket er lurt før det står på listen.** Strider tiltaket mot kundens regler, eller kan det skade kunden, tas det ut. Det står nederst under «Tatt ut», med grunnen.
+
+**Rekkefølge og resten**
+
+8. **Rekkefølgen er arbeidsrekkefølgen.** Det som andre oppgaver bygger på, står først, også på tvers av målene. Det som kan vente til resten er publisert, står under «Senere».
+9. **Status og ansvar står bare når de er kjent:** «Leverandøren gjør jobben».
+10. **Det som venter på et valg fra kunden, står samlet nederst**, gruppert etter valget, og hvert tiltak står med navn: «Hvilke målgrupper kunden satser på: en side for foreldre med små barn.» Numrene fra en tidligere liste står ikke i den nye listen.
+
+| Dårlig | Bra |
+|---|---|
+| 4. Side per tema: én kort side for hvert av temaene retur, frakt og garanti. 12. Rett sprikende fakta om frakt. 15. Samme fraktinfo på alle sider. | **Lag sider som svarer på det kundene spør om**<br>1. Lag en side om frakt: hva frakten koster, og hvor lang leveringstiden er til hver landsdel.<br>2. Lag en side om retur: hvor lenge kunden kan returnere, og hvordan returen sendes.<br>3. Lag en side om garanti: hva garantien dekker, og hvor lenge den varer.<br>**Rett sidene som finnes**<br>4. Bytt fraktprisen på produktsidene med prisen fra fraktsiden, og lenk dit. Venter på 1. |
+| Tekniske tiltak | Vi rydder bort gamle kopier av sidene, slik at Google viser riktig side. |

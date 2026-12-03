@@ -1,5 +1,15 @@
 # Endringslogg for Amalie
 
+## 1.3.0 – 2026-12-03
+
+Ny teksttype T10 for tiltakslister, og Amalie lastes når noen ber om en tiltaksliste. Detaljene står under.
+
+## Tillegg 2026-12-03: T10 tiltaksliste
+
+- **Ny teksttype T10 i `teksttyper.md`: tiltaksliste.** Gjelder tiltakslister, handlingsplaner og prioriteringslister. Øverst står det vi sier til kunden, med hele setninger som sier hva vi gjør. Under står den interne listen: mål som overskrift, oppgaver med verb først som sier hva som leveres og hva det bygger på, i arbeidsrekkefølge. Fakta hentes fra kundens egne kilder først, og kunden får bare spørsmål om det som spriker eller mangler. Arbeid som kan starte, venter ikke på svar. Én oppgave per leveranse. Tiltak som strider mot kundens regler, tas ut med grunnen. Valg kunden må ta, står gruppert med navn.
+- **Amalie lastes for tiltakslister.** Beskrivelsen nevner tiltakslister, handlingsplaner og prioriteringslister, og steg 1.3 sier at Amalie leser T10 før listen planlegges.
+- Grunnen: en tiltaksliste med over 50 tiltak for en kunde hadde tiltak som avhang av hverandre uten at det sto, og tiltakene sa ikke konkret hva vi skulle gjøre. Chris rettet en ny versjon punkt for punkt 3.12, og rettelsene er gjort generelle. Ingen regel dekket teksttypen. Eksemplene i regelen er hentet fra et annet område. Testene i `tests/` er ikke kjørt etter endringen.
+
 ## 1.2.0 – 2026-12-02
 
 Samler rettelsene fra 2. desember: bestemt form i ingressen (G5), KA5 appetitt og mellomtitler som spørsmål, svar eller verdi. Detaljene står under.
