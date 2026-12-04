@@ -1,5 +1,18 @@
 # Endringslogg for Amalie
 
+## 1.3.2 – 2026-12-04: færre spørsmål som mellomtitler
+
+- **G2 sier at ikke alle mellomtitlene skal være spørsmål.** Spørsmål virker når leseren ville søkt med de samme ordene. Får svaret plass i en kort mellomtittel, brukes svaret. Regelen har et nøytralt eksempel fra en side om en turisthytte, med tre spørsmål mot en blanding av spørsmål og svar.
+- **T2 sier at noen mellomtitler kan være svaret** og viser til G2.
+- Grunnen: Amalie gjorde alle mellomtitlene til spørsmål i grensesnittekst for et verktøy. Chris ville ha en nyanse: av og til en overskrift som svarer på spørsmålet (gjennomgangen 4.12). Feilen hører under G2, så ingen ny regel er laget.
+
+## 1.3.1 – 2026-12-03: T10 forklarer det listen bygger på
+
+- **Ny del «Dette er gjort» i T10 (punkt 2).** Mellom delen til kunden og den interne listen står hva arbeidet har bestått av, og hvert dokument, hver analyse og hver beslutning listen viser til, med navn, hva det er, hvem det er til, status og hvor det ligger.
+- **Nytt punkt 5: hver oppgave kan forstås alene.** Dokumenter står med fullt navn første gang. Hver oppgave sier i én setning hvorfor den gjøres. Fagord forklares, også i den interne listen.
+- **Punkt 4 sier at nummereringen fortsetter på tvers av målene.** Eksempelet «Venter på 1.3» er byttet med «Venter på 3». Punktene etter er nummerert om.
+- Grunnen: en tiltaksliste for en kunde viste til «utkastet», «anvisningen» og «en ny crawl» uten å si hvilke dokumenter det var, hvorfor oppgaven skulle gjøres eller hva ordene betydde. Chris skjønte ikke oppgavene uten å kjenne arbeidet fra før (3.12). Feilen hører under G1 og G6, og den kan skje i alle tiltakslister. Eksempelet i regelen er hentet fra et annet område. Testene i `tests/` er ikke kjørt etter endringen.
+
 ## 1.3.0 – 2026-12-03
 
 Ny teksttype T10 for tiltakslister, og Amalie lastes når noen ber om en tiltaksliste. Detaljene står under.

@@ -49,6 +49,12 @@ Skal leseren gjøre noe, står handlingen i de første ordene, før avsender og 
 | Vi har sett nærmere på flere forhold rundt reglene for dyr. | Ja, du kan ta med hund på bussen. |
 | Vi i bydelsutvalget har vedtatt at gata stenges. Gata stenges mandag. | Gata stenges for biler fra mandag. Bydelsutvalget vedtok det i går. |
 
+Mellomtitler som spørsmål virker når leseren ville søkt med de samme ordene. Gjør ikke alle mellomtitlene til spørsmål. En side med bare spørsmål leses som en liste over vanlige spørsmål, og leseren må lese avsnittet for å få svaret. Får svaret plass i en kort mellomtittel, bruk svaret. Bland gjerne: spørsmål der leseren leter med spørsmålet, og svar der svaret er det viktigste.
+
+| Bare spørsmål | Blandet |
+|---|---|
+| Hva koster det å overnatte? / Må jeg bestille? / Kan jeg ta med hund? | Hva koster det å overnatte? / Bestill plass før du går / Hunder sover i eget rom |
+
 ## G3. Skriv slik en flink person ville sagt det
 
 Teksten skal høres ut som en person som kan saken og forklarer den ved et bord.
